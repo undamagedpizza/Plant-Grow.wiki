@@ -28,6 +28,8 @@ Nitrogen Absorption
 
 In hydroponics, most of the nitrogen must be supplied as NO3(-) because the hydroponic media allows ammonium ions to become toxic exceedingly fast. For example, hydroponic plants can withstand concentrations of nitrogen (as nitrate) up to about 250 ppm while concentrations of nitrogen as ammonium are only withstood up until about 30 ppm. This is the reason why urea cannot be used as a nutrient salt in hydroponic gardening to supply all the nitrogen needed by the plants.
 
+The most important salts for providing nitrogen as nitrate in hydroponic gardening are potassium nitrate and calcium nitrate.
+
 Transition to Bloom
 
 Transition - First 2-3 weeks of the flowering stage
