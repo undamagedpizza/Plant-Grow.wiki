@@ -22,6 +22,12 @@ Vegetative Stage - Most importantly, should have high Nitrogen (first number)
 7-9-5 (although not ideal, it's okay that the middle and last number are a little off, since cannabis plants are less picky in the vegetative stage and there's plenty of Nitrogen)
 10-15-10 (a common ratio seen with cheap plant food - it will get the job done)
 
+Nitrogen Absorption
+
+ Plants absorb nitrogen either as NO3(-) (nitrate) or NH4(+)(ammonium) ions. Both of these ions supply nitrogen to the plant but they have dramatic differences inside the plant's metabolic pathways. Nitrate is absorbed by the plant slowly and provides the materials needed for the synthesis of amino acids and other structures while ammonia is absorbed rapidly and causes immediate plant toxicity if present in highly enough concentrations.
+
+In hydroponics, most of the nitrogen must be supplied as NO3(-) because the hydroponic media allows ammonium ions to become toxic exceedingly fast. For example, hydroponic plants can withstand concentrations of nitrogen (as nitrate) up to about 250 ppm while concentrations of nitrogen as ammonium are only withstood up until about 30 ppm. This is the reason why urea cannot be used as a nutrient salt in hydroponic gardening to supply all the nitrogen needed by the plants.
+
 Transition to Bloom
 
 Transition - First 2-3 weeks of the flowering stage
